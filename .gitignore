@@ -9,6 +9,7 @@ credentials*.json
 
 # Generated videos & caches
 output/
+work/
 media/
 tmp/
 *.mp4
