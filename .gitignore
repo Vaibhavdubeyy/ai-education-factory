@@ -1,0 +1,27 @@
+# Secrets & credentials (NEVER commit these!)
+.env
+.env.*
+!.env.example
+client_secret*.json
+service_account*.json
+token*.json
+credentials*.json
+
+# Generated videos & caches
+output/
+media/
+tmp/
+*.mp4
+*.mp3
+*.wav
+*.srt
+*.ass
+*.tex
+*.svg
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
